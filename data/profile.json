@@ -1,0 +1,1131 @@
+{
+  "profile": {
+    "handle": "Eren-D-Yaeger",
+    "displayName": "Eren-D-Yaeger",
+    "badge": "OPEN FOR COLLAB · 2026",
+    "roleTags": [
+      "Structural Engineering M.Sc.",
+      "AI Agent Architect",
+      "Full-Stack Indie Builder",
+      "33+ Hackathons Shipped"
+    ],
+    "school": "山东建筑大学 · 土木工程硕士",
+    "major": "工程结构与防灾减灾",
+    "researchTopic": "无机胶复合竹（InorgBam）外贴 CFRP 界面有效粘结长度与粘结性能试验 & Abaqus COH3D8 三维有限元仿真",
+    "sloganZh": "土木结构研途中的 AI Agent 架构师与全栈独立开发者——用确定性工程思维打造可验证的智能系统。",
+    "sloganEn": "Structural Engineering M.Sc. Candidate & Full-Stack AI Agent Builder — Bringing Deterministic Engineering Rigor to Agentic Systems.",
+    "githubUrl": "https://github.com/Eren-D-Yaeger",
+    "avatar": "/assets/avatar.jpg",
+    "heroOrb": "/assets/hero-orb.jpg",
+    "location": "Jinan, China",
+    "statusText": "正在推进 Kaggle $400k PLE 物理工程挑战赛 & 硕士论文实验研究"
+  },
+  "metrics": [
+    {
+      "id": "hackathons",
+      "label": "AI 黑客松正式提交",
+      "value": 33,
+      "suffix": "+",
+      "hint": "含香港数码港、Devpost 32 场连发 + Kaggle $400k"
+    },
+    {
+      "id": "desktop",
+      "label": "自研 Win64 桌面软件",
+      "value": 2,
+      "suffix": " 款",
+      "hint": "SnipasteClone 截图翻译 + UnifiedMedia 播下合一"
+    },
+    {
+      "id": "opensource",
+      "label": "全栈开源线上作品",
+      "value": 6,
+      "suffix": " 套",
+      "hint": "GitHub + 在线 Demo + 演示视频 + CI 全绿"
+    },
+    {
+      "id": "latency",
+      "label": "C++17 边缘引擎 P99",
+      "value": 100,
+      "suffix": " ns",
+      "hint": "TriageGate 临床急诊分诊亚微秒级评分核心"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "kaggle-ple-400k",
+      "title": "Kaggle · Google - Agent Harness on Physical-Engineering's Last Exam",
+      "workName": "PLE Civil Harness",
+      "category": "flagship",
+      "prizeOrScale": "$400,000 奖池",
+      "status": "主攻推进中 (截 2027-01-06)",
+      "statusType": "active",
+      "date": "2026.11 - 进行中",
+      "tech": [
+        "Python",
+        "TypeScript",
+        "taskbridge.Relay",
+        "pytest"
+      ],
+      "highlight": "针对 29 题物理工程基线三大失效模式（零文件退出/3D IFC 碰撞/硬约束违规），构建「领域求解 + 独立交付审计」双阶段确定性护栏框架，pytest 4/4 全绿。",
+      "teamOrId": "ple-submission · SHA 793bad42",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/ple-civil-harness",
+      "demoUrl": "",
+      "videoUrl": "",
+      "eventUrl": "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
+    },
+    {
+      "id": "cyberport-hk-ai-agent",
+      "title": "首届「智赋香江」AI 智能体应用大赛",
+      "workName": "EduVerse Agent（文脉智教）",
+      "category": "flagship",
+      "prizeOrScale": "HK$500,000+",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-03",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "AC-EC-1040 · EduVerse Lab",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://www.cyberport.hk/zh-hk/news/hong-kong-ai-agent-challenge-agents-in-actions/"
+    },
+    {
+      "id": "devpost-2-zyrelyx-global-ai-hackathon",
+      "title": "Zyrelyx Global AI Hackathon",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$15,000",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-07",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-3-open-agentic-web-challenge",
+      "title": "Open Agentic Web Challenge",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$10,000",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-12",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-4-arbiter-hacks-v1",
+      "title": "Arbiter Hacks V1",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$7,800",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-21",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-5-slay-hacks",
+      "title": "SLAY HACKS",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$4,500",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-25",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-6-genhacks",
+      "title": "GenHacks",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "CAD $1,050",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-26",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-7-accessed-hacks",
+      "title": "AccessED Hacks",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$225",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-20",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-8-green-shift-hacks",
+      "title": "Green Shift Hacks",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$125",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-10",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-9-global-perceive-drawing-chal",
+      "title": "Global Perceive Drawing Challenge",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "$50",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-20",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-10-ml-empowerment-build-challen",
+      "title": "ML Empowerment Build Challenge 4.0",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "250K 奖品池",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-09",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-11-innovart-2027",
+      "title": "InnovArt 2027",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-02",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-12-build-your-first-ai-app",
+      "title": "Build Your First AI App",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-09",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-13-inceptrix-3-0",
+      "title": "Inceptrix 3.0",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-24",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-14-unihacks",
+      "title": "unihacks",
+      "workName": "EduVerse Agent",
+      "category": "agent",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-25",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard",
+        "pytest"
+      ],
+      "highlight": "浏览器原生 4-Agent（Planner/FactChecker/TrilingualWriter/SafetyGuard）三语文化绘本与教学工作台，内置幻觉拦截门控与合规审计导出。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "videoUrl": "https://youtu.be/hmSuoSSvZ98",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-15-ai-agents-for-founders-chall",
+      "title": "AI Agents for Founders Challenge — HETIC 2026",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "€1,000",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-19",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-16-silicon-valley-buildathon",
+      "title": "Silicon Valley Buildathon",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "$500",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-15",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-17-launchpad-hacks",
+      "title": "LaunchPad Hacks",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "$300 + 奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-04",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-18-ai-openbuild",
+      "title": "AI OpenBuild",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "$150",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-10",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-19-syntax-summit",
+      "title": "Syntax Summit",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-14",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-20-dev-winter-of-creativity",
+      "title": "Dev Winter of Creativity",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-04",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-21-peninsula-innovation-hackath",
+      "title": "Peninsula Innovation Hackathon",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-10",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-22-global-open-source-competiti",
+      "title": "Global Open Source Competition",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-31",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-23-creators-ai-winter-challenge",
+      "title": "Creators AI Winter Challenge",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-04",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-24-safespace-hacks",
+      "title": "SafeSpace Hacks",
+      "workName": "ShieldPrompt",
+      "category": "medsec",
+      "prizeOrScale": "$280",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-09",
+      "tech": [
+        "Vanilla JS",
+        "规则安全引擎",
+        "PII 脱敏",
+        "pytest"
+      ],
+      "highlight": "零服务端、纯前端 Prompt 注入与敏感信息（API Key / JWT / PII）本地防火墙，在请求发往大模型前完成离线拦截与脱敏。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/shield-prompt",
+      "demoUrl": "https://eren-d-yaeger.github.io/shield-prompt/",
+      "videoUrl": "https://youtu.be/6yVLgJtBNeI",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-25-hackrise-26",
+      "title": "HACKRISE'26",
+      "workName": "ShieldPrompt",
+      "category": "medsec",
+      "prizeOrScale": "₹1,000",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-31",
+      "tech": [
+        "Vanilla JS",
+        "规则安全引擎",
+        "PII 脱敏",
+        "pytest"
+      ],
+      "highlight": "零服务端、纯前端 Prompt 注入与敏感信息（API Key / JWT / PII）本地防火墙，在请求发往大模型前完成离线拦截与脱敏。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/shield-prompt",
+      "demoUrl": "https://eren-d-yaeger.github.io/shield-prompt/",
+      "videoUrl": "https://youtu.be/6yVLgJtBNeI",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-26-code-for-humanity",
+      "title": "Code for Humanity",
+      "workName": "ShieldPrompt",
+      "category": "medsec",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-15",
+      "tech": [
+        "Vanilla JS",
+        "规则安全引擎",
+        "PII 脱敏",
+        "pytest"
+      ],
+      "highlight": "零服务端、纯前端 Prompt 注入与敏感信息（API Key / JWT / PII）本地防火墙，在请求发往大模型前完成离线拦截与脱敏。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/shield-prompt",
+      "demoUrl": "https://eren-d-yaeger.github.io/shield-prompt/",
+      "videoUrl": "https://youtu.be/6yVLgJtBNeI",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-27-phystech-2027",
+      "title": "PhysTech 2027",
+      "workName": "ShieldPrompt",
+      "category": "medsec",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-06-26",
+      "tech": [
+        "Vanilla JS",
+        "规则安全引擎",
+        "PII 脱敏",
+        "pytest"
+      ],
+      "highlight": "零服务端、纯前端 Prompt 注入与敏感信息（API Key / JWT / PII）本地防火墙，在请求发往大模型前完成离线拦截与脱敏。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/shield-prompt",
+      "demoUrl": "https://eren-d-yaeger.github.io/shield-prompt/",
+      "videoUrl": "https://youtu.be/6yVLgJtBNeI",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-28-urbanforge-engineering-tomor",
+      "title": "UrbanForge: Engineering Tomorrow's Cities",
+      "workName": "GridSpan",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-28",
+      "tech": [
+        "TypeScript",
+        "Python FastAPI",
+        "结构力学",
+        "pytest"
+      ],
+      "highlight": "结合结构工程背景的在线验算与城市日照阴影分析工作台，含简支梁弯矩/剪力/欧拉-伯努利挠度闭式解析解与本地降级求解。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/gridspan",
+      "demoUrl": "https://eren-d-yaeger.github.io/gridspan/",
+      "videoUrl": "https://youtu.be/6kwt-v0SWiU",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-29-innovate-for-impact",
+      "title": "Innovate for Impact",
+      "workName": "GridSpan",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-18",
+      "tech": [
+        "TypeScript",
+        "Python FastAPI",
+        "结构力学",
+        "pytest"
+      ],
+      "highlight": "结合结构工程背景的在线验算与城市日照阴影分析工作台，含简支梁弯矩/剪力/欧拉-伯努利挠度闭式解析解与本地降级求解。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/gridspan",
+      "demoUrl": "https://eren-d-yaeger.github.io/gridspan/",
+      "videoUrl": "https://youtu.be/6kwt-v0SWiU",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-30-stem-for-tomorrow",
+      "title": "STEM For Tomorrow",
+      "workName": "GridSpan",
+      "category": "devtools",
+      "prizeOrScale": "荣誉+奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-19",
+      "tech": [
+        "TypeScript",
+        "Python FastAPI",
+        "结构力学",
+        "pytest"
+      ],
+      "highlight": "结合结构工程背景的在线验算与城市日照阴影分析工作台，含简支梁弯矩/剪力/欧拉-伯努利挠度闭式解析解与本地降级求解。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/gridspan",
+      "demoUrl": "https://eren-d-yaeger.github.io/gridspan/",
+      "videoUrl": "https://youtu.be/6kwt-v0SWiU",
+      "eventUrl": "https://devpost.com/Eren-D-Yaeger"
+    },
+    {
+      "id": "devpost-31-305-codefest-edition-decembe",
+      "title": "305 CodeFest Edition December 2026",
+      "workName": "ShieldPrompt",
+      "category": "medsec",
+      "prizeOrScale": "4 项官方奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2027-01-01",
+      "tech": [
+        "Vanilla JS",
+        "规则安全引擎",
+        "PII 脱敏",
+        "pytest"
+      ],
+      "highlight": "零服务端、纯前端 Prompt 注入与敏感信息（API Key / JWT / PII）本地防火墙，在请求发往大模型前完成离线拦截与脱敏。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/shield-prompt",
+      "demoUrl": "https://eren-d-yaeger.github.io/shield-prompt/",
+      "videoUrl": "https://youtu.be/6yVLgJtBNeI",
+      "eventUrl": "https://devpost.com/software/shieldprompt-tdvf3a"
+    },
+    {
+      "id": "devpost-32-taskforge",
+      "title": "Taskforge",
+      "workName": "RunbookPilot",
+      "category": "devtools",
+      "prizeOrScale": "3 项官方奖品",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-11",
+      "tech": [
+        "Vanilla JS",
+        "Python FastAPI",
+        "状态机",
+        "pytest"
+      ],
+      "highlight": "面向开发者的事故分诊与恢复手册助手，自动分级 P0–P2、生成恢复检查单、检测高风险 SLA 承诺并支持 Dry-Run 回滚 Diff。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/runbook-pilot",
+      "demoUrl": "https://eren-d-yaeger.github.io/runbook-pilot/",
+      "videoUrl": "https://youtu.be/gQZmg0xbQlw",
+      "eventUrl": "https://devpost.com/software/runbookpilot-nmw2as"
+    },
+    {
+      "id": "devpost-33-ai-for-medicine-global-stude",
+      "title": "AI for Medicine: Global Student Hackathon",
+      "workName": "TriageGate",
+      "category": "medsec",
+      "prizeOrScale": "6 项赛道证书奖",
+      "status": "已正式提交",
+      "statusType": "submitted",
+      "date": "截 2026-12-05",
+      "tech": [
+        "C++17 (-O3)",
+        "FastAPI",
+        "TypeScript",
+        "SQLite",
+        "Docker"
+      ],
+      "highlight": "临床急诊分诊决策支持系统（NEWS2 + ESI-5 + 红旗门控 + 不可篡改审计链），C++17 边缘引擎 P99 100.0 ns，60 例基准 ESI 准确率 88.3%、危重灵敏度 91.7%。",
+      "teamOrId": "Devpost Official Submission",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/triage-gate",
+      "demoUrl": "https://eren-d-yaeger.github.io/triage-gate/",
+      "videoUrl": "",
+      "eventUrl": "https://devpost.com/software/triage-gate"
+    }
+  ],
+  "projects": [
+    {
+      "id": "snipaste-clone",
+      "name": "SnipasteClone",
+      "subtitle": "Windows 原生桌面截图 · 悬浮贴图 · 本地 OCR 选区翻译软件",
+      "category": "desktop",
+      "description": "使用 Python 3.12 + PySide6 从零复刻 Snipaste 核心效率工作流：支持 F1 框选截图、F3 桌面悬浮贴图、Ctrl+G 本地 RapidOCR 离线选区翻译、单实例托盘常驻，并完成 2,186 项 Qt 模块裁剪瘦身与独立 exe 打包。",
+      "tech": [
+        "Python 3.12",
+        "PySide6 6.12",
+        "RapidOCR (ONNX)",
+        "OpenCV",
+        "PyInstaller"
+      ],
+      "metrics": "F1 截图 / F3 贴图 / Ctrl+G 离线翻译 · 打包瘦身 544MB → 370MB · 独立 EXE 日常主力在用",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/snipaste-clone",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "unified-media",
+      "name": "UnifiedMedia v1.6",
+      "subtitle": "本地 libmpv 真全屏播放器 + 多站智能视频/合集批量下载器 + AI 字幕",
+      "category": "desktop",
+      "description": "单窗口整合高速播放与全能下载的 Windows 桌面软件：集成 libmpv 真全屏 0.25–4.0x 不变调倍速播放、yt-dlp/gallery-dl/QtWebEngine 智能链接识别与批量下载、本地 Whisper 双语字幕与上下文神经翻译、硬字幕 OCR 与媒体库管理。",
+      "tech": [
+        "Python",
+        "PySide6",
+        "libmpv",
+        "yt-dlp / gallery-dl",
+        "Whisper AI",
+        "QtWebEngine"
+      ],
+      "metrics": "播放 + 下载 + AI 字幕一体化 · 支持 0.25–4.0x 真全屏 · 绿色便携 Win64 发布包",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/unified-media",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "triage-gate",
+      "name": "TriageGate",
+      "subtitle": "超低延迟临床分诊与红旗门控审计系统",
+      "category": "agent",
+      "description": "面向急诊分诊场景的确定性评估引擎，融合 NEWS2、ESI-5 与临床红旗规则，结合不可篡改审计链，实现亚微秒级边缘分诊与可解释决策留痕。",
+      "tech": [
+        "C++17 (-O3)",
+        "FastAPI",
+        "TypeScript",
+        "SQLite"
+      ],
+      "metrics": "C++17 边缘引擎 P99 100.0 ns · 60 例基准 ESI 准确率 88.3% · 危重灵敏度 91.7%",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/triage-gate",
+      "demoUrl": "https://eren-d-yaeger.github.io/triage-gate/",
+      "featured": true
+    },
+    {
+      "id": "eduverse-agent",
+      "name": "EduVerse Agent（文脉智教）",
+      "subtitle": "香港数码港参赛作品 · 4-Agent 三语文化绘本引擎",
+      "category": "agent",
+      "description": "采用 Planner / FactChecker / TrilingualWriter / SafetyGuard 四智能体流水线，面向大湾区教育场景生成普通话、粤语、英语三语互动文化绘本并内置幻觉门控。",
+      "tech": [
+        "4-Agent 编排",
+        "Web Speech API",
+        "Node.js",
+        "SafetyGuard"
+      ],
+      "metrics": "4-Agent 编排 · 三语语音朗读 · 实时事实核验与安全门控",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/eduverse-agentic-web",
+      "demoUrl": "https://eren-d-yaeger.github.io/eduverse-agentic-web/",
+      "featured": true
+    },
+    {
+      "id": "gridspan",
+      "name": "GridSpan",
+      "subtitle": "基础设施韧性评估与多维度工程推演平台",
+      "category": "engineering",
+      "description": "面向城市基础设施与结构网格的交互式风险评估与方案比选系统，将确定性力学与空间拓扑计算转化为可视化的工程决策工作台。",
+      "tech": [
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "Canvas / Geo"
+      ],
+      "metrics": "全栈开源 · 线上交互 Demo · CI 自动化验证",
+      "repoUrl": "https://github.com/Eren-D-Yaeger",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "runbook-pilot",
+      "name": "RunbookPilot",
+      "subtitle": "面向 SRE 与运维场景的可验证自动化手册引擎",
+      "category": "fullstack",
+      "description": "将事故响应 Runbook 编译为带前置条件、回滚点与审计轨迹的可执行工作流，减少人工排障失误并提升恢复确定性。",
+      "tech": [
+        "TypeScript",
+        "FastAPI",
+        "Docker",
+        "GitHub Actions"
+      ],
+      "metrics": "步骤级状态机 · 可回滚执行 · CI 全绿交付",
+      "repoUrl": "https://github.com/Eren-D-Yaeger",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "shield-prompt",
+      "name": "ShieldPrompt",
+      "subtitle": "LLM 提示词注入检测与策略防护网关",
+      "category": "agent",
+      "description": "在 Agent 与大模型调用入口建立多层规则与语义审查门禁，识别越狱、数据外泄与敏感指令注入，输出可审计的拦截报告。",
+      "tech": [
+        "Python",
+        "TypeScript",
+        "Rule Engine",
+        "FastAPI"
+      ],
+      "metrics": "多层注入检测 · 策略可配置 · 全栈在线演示",
+      "repoUrl": "https://github.com/Eren-D-Yaeger",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "ple-civil-harness",
+      "name": "PLE Civil Harness",
+      "subtitle": "Kaggle $400k 物理工程两阶段确定性审计框架",
+      "category": "engineering",
+      "description": "针对 Physical-Engineering's Last Exam 29 题基线的三大典型失效模式，构建「领域求解 + 独立交付审计」双阶段 Agent Harness，强化单位量纲、边界条件与数值自洽性校验。",
+      "tech": [
+        "Python",
+        "TypeScript",
+        "taskbridge.Relay",
+        "pytest"
+      ],
+      "metrics": "双阶段确定性审计 · pytest 4/4 全绿 · Kaggle $400k 主攻方案",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/ple-civil-harness",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "campus-helper",
+      "name": "「校兔互助」山建大校园互助小程序",
+      "subtitle": "全链路校园互助与即时服务微信小程序",
+      "category": "fullstack",
+      "description": "面向高校师生的全栈微信小程序，涵盖需求发布、接单履约、消息通知、信用校验与后台治理全流程，持续迭代至 v1.39.0。",
+      "tech": [
+        "微信小程序",
+        "微信云开发",
+        "Node.js",
+        "NoSQL"
+      ],
+      "metrics": "v1.39.0 · 25 个页面 · 9 个云函数 · 75 个云端 Action",
+      "repoUrl": "",
+      "demoUrl": "",
+      "featured": true
+    },
+    {
+      "id": "unified-studio",
+      "name": "自媒体 + 电商矩阵统一总工作台",
+      "subtitle": "多服务协同内容生产与运营中台",
+      "category": "fullstack",
+      "description": "将内容策划、素材编排、多平台发布与电商选品数据收拢到统一 Web 工作台，配套端到端回归测试脚本保障发布稳定性。",
+      "tech": [
+        "Node.js",
+        "Web 全栈",
+        "REST API",
+        "自动化回归"
+      ],
+      "metrics": "3 套核心服务联动 · 23/23 回归测试全绿",
+      "repoUrl": "",
+      "demoUrl": "",
+      "featured": false
+    },
+    {
+      "id": "astock-workbench",
+      "name": "AStock Workbench v2",
+      "subtitle": "A 股量化数据抓取、清洗与回测研究平台",
+      "category": "infra",
+      "description": "高稳定性本地量化研究与回测中台，支持行情同步、因子计算、策略回测与异常自愈，在高并发抓取压测下保持零服务端崩溃。",
+      "tech": [
+        "Python",
+        "Node.js",
+        "SQLite",
+        "量化回测"
+      ],
+      "metrics": "单日 20,610 次请求 · 0×500 错误 · 稳定运行",
+      "repoUrl": "",
+      "demoUrl": "",
+      "featured": false
+    },
+    {
+      "id": "ops-multi-agent",
+      "name": "多智能体工程协同中枢（_ops + DSH）",
+      "subtitle": "跨工具、异构多 AI 编排与隐私硬门禁体系",
+      "category": "infra",
+      "description": "自研本地多智能体协同基础设施，提供 18 个 MCP 工具接口、文件锁与隐私硬拦截、热检查点接力及异源红队交叉复核闭环。",
+      "tech": [
+        "Node.js ESM",
+        "MCP Protocol",
+        "Multi-Agent",
+        "Privacy Gate"
+      ],
+      "metrics": "MCP 18 工具 · 隐私硬拦截 · 异源红队交叉审计",
+      "repoUrl": "",
+      "demoUrl": "",
+      "featured": true
+    }
+  ],
+  "skills": {
+    "radar": [
+      {
+        "label": "AI Agent 架构",
+        "score": 95
+      },
+      {
+        "label": "全栈工程开发",
+        "score": 90
+      },
+      {
+        "label": "结构力学 & 有限元",
+        "score": 92
+      },
+      {
+        "label": "数学建模 & 算法",
+        "score": 88
+      },
+      {
+        "label": "系统与 DevOps",
+        "score": 86
+      },
+      {
+        "label": "自动化测试与交付",
+        "score": 93
+      }
+    ],
+    "groups": [
+      {
+        "id": "ai-agent",
+        "title": "AI & Agent 工程",
+        "items": [
+          "Multi-Agent 编排",
+          "MCP 协议开发",
+          "Deterministic Harness",
+          "Prompt 安全与门控",
+          "异源红队审计",
+          "RAG 与事实核验"
+        ]
+      },
+      {
+        "id": "fullstack-edge",
+        "title": "全栈 · 桌面软件与边缘开发",
+        "items": [
+          "TypeScript / React / Motion",
+          "PySide6 桌面端 / PyInstaller",
+          "libmpv / yt-dlp / ONNX OCR",
+          "Node.js ESM / FastAPI",
+          "C++17 (-O3) 低延迟",
+          "微信小程序 / 云开发"
+        ]
+      },
+      {
+        "id": "civil-research",
+        "title": "土木工程与科研计算",
+        "items": [
+          "Abaqus COH3D8 有限元",
+          "CFRP-复合竹界面粘结试验",
+          "结构防灾减灾分析",
+          "GIS / rasterio / geopandas",
+          "运筹优化与敏感性分析",
+          "XeLaTeX 英文学术排版"
+        ]
+      },
+      {
+        "id": "engineering-devops",
+        "title": "工程化与自动化工具链",
+        "items": [
+          "pytest / 自动化回归",
+          "GitHub Actions CI/CD",
+          "Docker 容器化",
+          "端到端浏览器测试",
+          "隐私门禁与合规审计",
+          "热检查点与静默备份"
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2026.12",
+      "title": "33 场国际 AI 黑客松连发 & 6 套开源全栈上线",
+      "tag": "AI HACKATHONS",
+      "summary": "正式提交香港数码港「智赋香江」（EduVerse Agent）及 32 场 Devpost 国际 AI 黑客松（TriageGate / EduVerse / RunbookPilot / ShieldPrompt / GridSpan），全部配备 GitHub 源码、在线 Demo 与自动化测试。"
+    },
+    {
+      "date": "2026.11",
+      "title": "Kaggle $400k PLE 主攻 & SnipasteClone / UnifiedMedia 桌面软件定版",
+      "tag": "KAGGLE & DESKTOP",
+      "summary": "启动 Kaggle Physical-Engineering's Last Exam 两阶段审计框架 PLE Civil Harness；同步完成自研 Windows 桌面工具 SnipasteClone（截图/贴图/离线 OCR 翻译）与 UnifiedMedia v1.6（libmpv 真全屏播放 + 多站批量下载 + AI 字幕）打包发布。"
+    },
+    {
+      "date": "2026.10",
+      "title": "校兔互助 v1.39.0 & 多智能体协同中枢 _ops 落地",
+      "tag": "FULLSTACK & INFRA",
+      "summary": "山建大校园互助微信小程序迭代至 25 页 / 9 云函数 / 75 云端 Action；搭建跨工具多 AI 协同中枢（MCP 18 工具 + 隐私门禁 + 异源红队审计）。"
+    },
+    {
+      "date": "2024.09 - 至今",
+      "title": "山东建筑大学 · 土木工程硕士研究生",
+      "tag": "STRUCTURAL RESEARCH",
+      "summary": "聚焦工程结构与防灾减灾方向，深入开展无机胶复合竹（InorgBam）外贴 CFRP 界面粘结性能试验与 Abaqus COH3D8 三维有限元仿真，探索工程力学与 AI Agent 的交叉落地。"
+    }
+  ]
+}

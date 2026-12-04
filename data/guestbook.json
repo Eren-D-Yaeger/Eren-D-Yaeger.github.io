@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "gb-init-002",
+      "author": "Structural Lab Peer",
+      "role": "科研同门",
+      "message": "把土木有限元与确定性 AI Agent 审计结合起来很有意思，祝 Kaggle $400k PLE 挑战赛和 CFRP-复合竹试验双丰收！",
+      "color": "#38bdf8",
+      "createdAt": "2026-12-03T14:20:00.000Z"
+    },
+    {
+      "id": "gb-init-001",
+      "author": "Eren-D-Yaeger",
+      "role": "Host · Builder",
+      "message": "欢迎来到我的个人主页！无论你是来交流 AI Agent 架构、黑客松组队，还是探讨土木结构与有限元仿真，都欢迎在这里留下脚印。",
+      "color": "#a78bfa",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    }
+  ]
+}
