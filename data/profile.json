@@ -854,6 +854,24 @@
       "featured": true
     },
     {
+      "id": "burn-note",
+      "name": "私密信（Burn Note）",
+      "subtitle": "零知识端到端加密 · 多文件阅后即焚与双向私密回信 Web 应用",
+      "category": "fullstack",
+      "description": "基于浏览器原生 Web Crypto API（AES-256-GCM + BN02 二进制打包 + 定长随机填充 + 可选 PBKDF2/HKDF 口令保护）打造的国内直连阅后即焚网站；后端采用零落盘纯内存滚动池，支持 GET 只读防微信爬虫误焚、POST 拆封先删后返、单次 ≤10 MB 多文件加密下载与退出清零。",
+      "tech": [
+        "Web Crypto API",
+        "AES-256-GCM",
+        "Node.js ESM",
+        "Docker",
+        "Zero-Disk RAM"
+      ],
+      "metrics": "端到端本地加密 · 单次 ≤10 MB 多文件 · 纯内存阅后即焚 · 零域名国内直连上线",
+      "repoUrl": "",
+      "demoUrl": "https://mota21-burn-note.ms.show/",
+      "featured": true
+    },
+    {
       "id": "triage-gate",
       "name": "TriageGate",
       "subtitle": "超低延迟临床分诊与红旗门控审计系统",
