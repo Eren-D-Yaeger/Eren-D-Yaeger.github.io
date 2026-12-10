@@ -33,7 +33,7 @@
       "label": "自研 Win64 桌面软件",
       "value": 2,
       "suffix": " 款",
-      "hint": "SnipasteClone 截图翻译 + UnifiedMedia 播下合一"
+      "hint": "浮帧 PinFrame 截图翻译 + UnifiedMedia 播下合一"
     },
     {
       "id": "opensource",
@@ -817,11 +817,13 @@
   ],
   "projects": [
     {
-      "id": "snipaste-clone",
-      "name": "SnipasteClone",
+      "id": "pinframe",
+      "name": "浮帧 PinFrame",
       "subtitle": "Windows 原生桌面截图 · 悬浮贴图 · 本地 OCR 选区翻译软件",
       "category": "desktop",
-      "description": "使用 Python 3.12 + PySide6 从零复刻 Snipaste 核心效率工作流：支持 F1 框选截图、F3 桌面悬浮贴图、Ctrl+G 本地 RapidOCR 离线选区翻译、单实例托盘常驻，并完成 2,186 项 Qt 模块裁剪瘦身与独立 exe 打包。",
+      "description": "基于 Python 3.12 + PySide6 打造的 Windows 轻量级桌面效率工具：支持 F1 框选截屏与标注、F3 桌面悬浮贴图置顶、Ctrl+G 本地 RapidOCR 离线选区翻译与单实例托盘常驻，并完成 2,186 项 Qt 模块裁剪瘦身与独立 EXE 打包。",
+      "screenshot": "/assets/pinframe-preview.png",
+      "screenshotCaption": "浮帧 PinFrame v0.2.0 主界面实拍（F1 截图 · F3 悬浮贴图 · Ctrl+G 离线 OCR 翻译）",
       "tech": [
         "Python 3.12",
         "PySide6 6.12",
@@ -830,7 +832,7 @@
         "PyInstaller"
       ],
       "metrics": "F1 截图 / F3 贴图 / Ctrl+G 离线翻译 · 打包瘦身 544MB → 370MB · 独立 EXE 日常主力在用",
-      "repoUrl": "https://github.com/Eren-D-Yaeger/snipaste-clone",
+      "repoUrl": "https://github.com/Eren-D-Yaeger/pinframe",
       "demoUrl": "",
       "featured": true
     },
@@ -1129,9 +1131,9 @@
     },
     {
       "date": "2026.11",
-      "title": "Kaggle $400k PLE 主攻 & SnipasteClone / UnifiedMedia 桌面软件定版",
+      "title": "Kaggle $400k PLE 主攻 & 浮帧 PinFrame / UnifiedMedia 桌面软件定版",
       "tag": "KAGGLE & DESKTOP",
-      "summary": "启动 Kaggle Physical-Engineering's Last Exam 两阶段审计框架 PLE Civil Harness；同步完成自研 Windows 桌面工具 SnipasteClone（截图/贴图/离线 OCR 翻译）与 UnifiedMedia v1.6（libmpv 真全屏播放 + 多站批量下载 + AI 字幕）打包发布。"
+      "summary": "启动 Kaggle Physical-Engineering's Last Exam 两阶段审计框架 PLE Civil Harness；同步完成自研 Windows 桌面工具浮帧 PinFrame（截图/贴图/离线 OCR 翻译）与 UnifiedMedia v1.6（libmpv 真全屏播放 + 多站批量下载 + AI 字幕）打包发布。"
     },
     {
       "date": "2026.10",
